@@ -62,3 +62,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+#pip install -r requirements.txt
+#python main.py --shots 1000
